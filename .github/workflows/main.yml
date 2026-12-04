@@ -1,3 +1,4 @@
+
 name: Deploy ShiftCover to GitHub Pages
 
 on:
@@ -36,7 +37,7 @@ jobs:
 
       - name: Build production bundle
         env:
-          VITE_BASE_PATH: ${{ steps.pages.outputs.base_path }}/
+          VITE_BASE_PATH: /
         run: npm run build
 
       - name: Add SPA 404 fallback
@@ -57,4 +58,3 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
-
