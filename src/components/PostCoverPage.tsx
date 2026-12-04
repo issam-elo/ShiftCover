@@ -154,7 +154,7 @@ export const PostCoverPage: React.FC<PostCoverPageProps> = ({
 
   return (
     <form onSubmit={handleSubmit} className="flex flex-col flex-1 min-h-0">
-      <div className="px-3 sm:px-6 pt-3 sm:pt-5 pb-2.5 sm:pb-3.5 shrink-0">
+      <div className="w-full max-w-[1760px] mx-auto px-3 sm:px-5 lg:px-7 pt-3 sm:pt-5 pb-2.5 sm:pb-3.5 shrink-0">
         <h1 className="m-0 text-[22px] sm:text-[28px] font-extrabold tracking-[-0.02em] text-[#14122B] dark:text-[#F1F0FF]">
           Post a shift cover
         </h1>
@@ -163,7 +163,7 @@ export const PostCoverPage: React.FC<PostCoverPageProps> = ({
         </p>
       </div>
 
-      <div className="flex-1 min-h-0 overflow-y-auto grid grid-cols-1 lg:grid-cols-[1fr_300px] gap-3 sm:gap-[14px] px-3 sm:px-6 pb-20 lg:pb-6">
+      <div className="w-full max-w-[1760px] mx-auto flex-1 min-h-0 overflow-y-auto grid grid-cols-1 lg:grid-cols-[1fr_clamp(300px,24vw,390px)] gap-3 sm:gap-[clamp(14px,1.4vw,22px)] px-3 sm:px-5 lg:px-7 pb-20 lg:pb-6">
         <div className="grid grid-cols-1 md:grid-cols-2 md:grid-rows-[auto_1fr] gap-3 sm:gap-[14px]">
           {/* Step 1: About you */}
           <section className="bg-white dark:bg-[#1C1A3A] border border-transparent dark:border-[#38336E] rounded-[20px] sm:rounded-[24px] p-4 sm:p-5 flex flex-col gap-3 sm:gap-3.5">

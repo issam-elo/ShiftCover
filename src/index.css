@@ -63,8 +63,8 @@ html.dark .sc-day-tile-shadow {
 
 .sc-card-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(clamp(235px, 18vw, 310px), 1fr));
+  gap: clamp(14px, 1.3vw, 22px);
   align-content: start;
 }
 

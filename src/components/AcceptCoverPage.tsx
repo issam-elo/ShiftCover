@@ -114,7 +114,7 @@ export const AcceptCoverPage: React.FC<AcceptCoverPageProps> = ({
 
   return (
     <div className="flex flex-col flex-1 min-h-0">
-      <div className="px-3 sm:px-6 pt-3 sm:pt-5 pb-2.5 sm:pb-3.5 shrink-0">
+      <div className="w-full max-w-[1760px] mx-auto px-3 sm:px-5 lg:px-7 pt-3 sm:pt-5 pb-2.5 sm:pb-3.5 shrink-0">
         <h1 className="m-0 text-[22px] sm:text-[28px] font-extrabold tracking-[-0.02em] text-[#14122B] dark:text-[#F1F0FF]">
           Accept this shift cover
         </h1>
@@ -123,7 +123,7 @@ export const AcceptCoverPage: React.FC<AcceptCoverPageProps> = ({
         </p>
       </div>
 
-      <div className="flex-1 min-h-0 overflow-y-auto grid grid-cols-1 lg:grid-cols-2 gap-3 sm:gap-[14px] px-3 sm:px-6 pb-24 md:pb-6">
+      <div className="w-full max-w-[1760px] mx-auto flex-1 min-h-0 overflow-y-auto grid grid-cols-1 lg:grid-cols-2 gap-3 sm:gap-[clamp(14px,1.4vw,22px)] px-3 sm:px-5 lg:px-7 pb-24 md:pb-6">
         {/* Left Column: Summary card + What happens next */}
         <div className="flex flex-col gap-3 sm:gap-[14px]">
           <article className="bg-white dark:bg-[#1C1A3A] border border-transparent dark:border-[#38336E] rounded-[22px] sm:rounded-[26px] p-[6px] sm:p-[8px] flex flex-col gap-2.5 sm:gap-3">

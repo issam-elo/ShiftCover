@@ -38,7 +38,7 @@ export const ShiftCard: React.FC<ShiftCardProps> = ({
       className="bg-white dark:bg-[#1C1A3A] border border-transparent dark:border-[#38336E] rounded-[22px] sm:rounded-[26px] p-[6px] sm:p-[8px] flex flex-col gap-[8px] sm:gap-[10px] transition-shadow hover:shadow-[0_10px_28px_rgba(91,61,245,0.12)] dark:hover:shadow-[0_10px_28px_rgba(0,0,0,0.35)]"
     >
       <div
-        className={`rounded-[17px] sm:rounded-[20px] p-3 sm:p-[14px] min-h-[118px] sm:min-h-[150px] flex flex-col transition-colors duration-300 ${
+        className={`rounded-[17px] sm:rounded-[20px] p-3 sm:p-4 min-h-[118px] sm:min-h-[clamp(142px,13vh,178px)] flex flex-col transition-colors duration-300 ${
           isNewest
             ? 'sc-featured-hero text-white'
             : 'bg-[#E9EAF3] dark:bg-[#2A2658] text-[#14122B] dark:text-[#F1F0FF]'
@@ -67,7 +67,7 @@ export const ShiftCard: React.FC<ShiftCardProps> = ({
         </div>
 
         <div className="font-bold text-[13px] sm:text-[14px] mt-auto">{formatted.dayLabel}</div>
-        <div className="font-mono-tabular font-bold text-[22px] sm:text-[25px] tracking-[-0.02em] leading-[1.2]">
+        <div className="font-mono-tabular font-bold text-[22px] sm:text-[clamp(23px,1.5vw,28px)] tracking-[-0.02em] leading-[1.2]">
           {formatted.timeRange}
         </div>
         <div className="text-[10.5px] sm:text-[11px] font-bold tracking-[0.06em] uppercase opacity-80 flex items-center gap-2 mt-0.5">

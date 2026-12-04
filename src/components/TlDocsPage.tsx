@@ -22,7 +22,7 @@ export const TlDocsPage: React.FC<TlDocsPageProps> = ({
 
   return (
     <div className="flex flex-col flex-1 min-h-0">
-      <div className="px-4 sm:px-6 pt-5 pb-3.5 flex flex-wrap items-end justify-between gap-3">
+      <div className="w-full max-w-[1760px] mx-auto px-4 sm:px-5 lg:px-7 pt-5 pb-3.5 flex flex-wrap items-end justify-between gap-3">
         <div>
           <h1 className="m-0 text-[26px] sm:text-[28px] font-extrabold tracking-[-0.02em] text-[#14122B] dark:text-[#F1F0FF]">
             Team Leaders &amp; Docs
@@ -50,7 +50,7 @@ export const TlDocsPage: React.FC<TlDocsPageProps> = ({
         </div>
       </div>
 
-      <div className="flex-1 min-h-0 overflow-y-auto px-4 sm:px-6 pb-7 flex flex-col gap-4">
+      <div className="w-full max-w-[1760px] mx-auto flex-1 min-h-0 overflow-y-auto px-4 sm:px-5 lg:px-7 pb-7 flex flex-col gap-4">
         {/* Live KPI Cards */}
         <section aria-label="Live board metrics" className="grid grid-cols-2 lg:grid-cols-4 gap-3.5">
           <div className="bg-white dark:bg-[#1C1A3A] border border-transparent dark:border-[#38336E] rounded-[22px] p-4 flex flex-col gap-1">

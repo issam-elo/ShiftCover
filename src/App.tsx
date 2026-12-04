@@ -367,8 +367,8 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="sc-backdrop h-dvh p-1.5 sm:p-4 md:p-6 xl:p-8 box-border flex flex-col overflow-hidden">
-        <div className="w-full max-w-[1680px] mx-auto bg-[#F0F1F7] dark:bg-[#161430] rounded-[20px] sm:rounded-[28px] lg:rounded-[32px] overflow-hidden sc-window-shadow border border-transparent dark:border-[#38336E] flex flex-col flex-1 min-h-0">
+      <div className="sc-backdrop h-dvh p-1.5 sm:p-[clamp(10px,1.2vw,20px)] box-border flex flex-col overflow-hidden">
+        <div className="w-full max-w-[2200px] mx-auto bg-[#F0F1F7] dark:bg-[#161430] rounded-[20px] sm:rounded-[26px] xl:rounded-[30px] overflow-hidden sc-window-shadow border border-transparent dark:border-[#38336E] flex flex-col flex-1 min-h-0">
           <TopBar
             route={route}
             timezone={timezone}

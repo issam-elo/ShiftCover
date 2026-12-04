@@ -25,14 +25,14 @@ export const TopBar: React.FC<TopBarProps> = ({
   const isBoard = route === 'board';
 
   return (
-    <header className="bg-white dark:bg-[#1C1A3A] border-b border-transparent dark:border-[#38336E] flex items-center justify-between md:justify-start gap-2 sm:gap-3.5 px-3 sm:px-6 py-2.5 sm:py-3.5 flex-nowrap md:flex-wrap shrink-0">
+    <header className="bg-white dark:bg-[#1C1A3A] border-b border-transparent dark:border-[#38336E] flex items-center justify-between md:justify-start gap-2 lg:gap-3.5 px-3 sm:px-5 lg:px-7 py-2.5 sm:py-3.5 flex-nowrap shrink-0">
       <button
         type="button"
         onClick={() => onNavigate('board')}
-        className="flex items-center gap-2 font-extrabold text-[16px] sm:text-[20px] text-[#14122B] dark:text-[#F1F0FF] cursor-pointer bg-transparent border-0 p-0 whitespace-nowrap shrink-0"
+        className="flex items-center gap-2 font-extrabold text-[16px] sm:text-[19px] lg:text-[21px] text-[#14122B] dark:text-[#F1F0FF] cursor-pointer bg-transparent border-0 p-0 whitespace-nowrap shrink-0"
       >
         <span
-          className="hidden md:block w-[30px] h-[30px] rounded-[10px] bg-[#5B3DF5] dark:bg-[#6C4DF4] shrink-0"
+          className="hidden md:block w-[28px] h-[28px] lg:w-[32px] lg:h-[32px] rounded-[10px] bg-[#5B3DF5] dark:bg-[#6C4DF4] shrink-0"
           aria-hidden="true"
         />
         <span>ShiftCover</span>
@@ -45,7 +45,7 @@ export const TopBar: React.FC<TopBarProps> = ({
           onChange={(e) => onSearchChange(e.target.value)}
           aria-label="Search shifts"
           placeholder="Search name, agent ID or TL ID"
-          className="hidden md:block flex-1 min-w-[180px] max-w-[340px] lg:max-w-[420px] min-h-[44px] rounded-full border-0 bg-[#ECEDF4] dark:bg-[#2A2658] px-[18px] text-[14px] font-medium text-[#14122B] dark:text-[#F1F0FF] placeholder:text-[#6B6A85] dark:placeholder:text-[#B5B2DC] ml-2 focus:outline-2 focus:outline-[#5B3DF5]"
+          className="hidden md:block flex-1 min-w-[140px] max-w-[340px] lg:max-w-[440px] xl:max-w-[540px] min-h-[42px] lg:min-h-[44px] rounded-full border-0 bg-[#ECEDF4] dark:bg-[#2A2658] px-4 lg:px-[18px] text-[13.5px] lg:text-[14px] font-medium text-[#14122B] dark:text-[#F1F0FF] placeholder:text-[#6B6A85] dark:placeholder:text-[#B5B2DC] ml-1 lg:ml-2 focus:outline-2 focus:outline-[#5B3DF5]"
         />
       ) : (
         <button
@@ -57,7 +57,7 @@ export const TopBar: React.FC<TopBarProps> = ({
         </button>
       )}
 
-      <div className="flex items-center gap-2 sm:gap-3.5 ml-auto md:ml-0 md:contents">
+      <div className="flex items-center gap-2 lg:gap-3.5 ml-auto md:ml-0 md:contents">
         <div
           role="group"
           aria-label="Timezone"
@@ -69,7 +69,7 @@ export const TopBar: React.FC<TopBarProps> = ({
             type="button"
             onClick={() => onTimezoneChange('morocco')}
             aria-pressed={timezone === 'morocco'}
-            className={`px-2 sm:px-4 py-1.5 sm:py-2 rounded-full text-[11px] sm:text-[13px] font-bold cursor-pointer border-0 transition-colors whitespace-nowrap ${
+            className={`px-2 sm:px-3 lg:px-4 py-1.5 sm:py-2 rounded-full text-[11px] sm:text-[12.5px] lg:text-[13px] font-bold cursor-pointer border-0 transition-colors whitespace-nowrap ${
               timezone === 'morocco'
                 ? 'bg-[#5B3DF5] dark:bg-[#6C4DF4] text-white'
                 : 'bg-transparent text-[#4B4A66] dark:text-[#B5B2DC] hover:text-[#14122B] dark:hover:text-white'
@@ -81,7 +81,7 @@ export const TopBar: React.FC<TopBarProps> = ({
             type="button"
             onClick={() => onTimezoneChange('canada')}
             aria-pressed={timezone === 'canada'}
-            className={`px-2 sm:px-4 py-1.5 sm:py-2 rounded-full text-[11px] sm:text-[13px] font-bold cursor-pointer border-0 transition-colors whitespace-nowrap ${
+            className={`px-2 sm:px-3 lg:px-4 py-1.5 sm:py-2 rounded-full text-[11px] sm:text-[12.5px] lg:text-[13px] font-bold cursor-pointer border-0 transition-colors whitespace-nowrap ${
               timezone === 'canada'
                 ? 'bg-[#5B3DF5] dark:bg-[#6C4DF4] text-white'
                 : 'bg-transparent text-[#4B4A66] dark:text-[#B5B2DC] hover:text-[#14122B] dark:hover:text-white'
@@ -149,7 +149,7 @@ export const TopBar: React.FC<TopBarProps> = ({
           <button
             type="button"
             onClick={() => onNavigate('post')}
-            className="hidden md:inline-flex items-center justify-center border-0 rounded-full min-h-[44px] px-[22px] font-bold text-[14px] bg-[#5B3DF5] dark:bg-[#6C4DF4] text-white cursor-pointer whitespace-nowrap shrink-0 hover:opacity-95"
+            className="hidden md:inline-flex items-center justify-center border-0 rounded-full min-h-[42px] lg:min-h-[44px] px-4 lg:px-[22px] font-bold text-[13.5px] lg:text-[14px] bg-[#5B3DF5] dark:bg-[#6C4DF4] text-white cursor-pointer whitespace-nowrap shrink-0 hover:opacity-95"
           >
             + Post a cover
           </button>

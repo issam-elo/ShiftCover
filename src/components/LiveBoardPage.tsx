@@ -123,7 +123,7 @@ export const LiveBoardPage: React.FC<LiveBoardPageProps> = ({
       <div
         role="tablist"
         aria-label="Queue filter"
-        className="flex gap-2 md:gap-[10px] px-3 sm:px-6 pt-2.5 sm:pt-4 overflow-x-auto sc-no-scrollbar md:flex-wrap shrink-0"
+        className="flex gap-2 md:gap-[10px] px-3 sm:px-5 lg:px-7 pt-2.5 sm:pt-4 overflow-x-auto sc-no-scrollbar md:flex-wrap shrink-0"
       >
         <button
           type="button"
@@ -224,8 +224,8 @@ export const LiveBoardPage: React.FC<LiveBoardPageProps> = ({
         </div>
       </div>
 
-      {/* Desktop 2-column body: 268px filter sidebar + scrollable card grid */}
-      <div className="flex-1 min-h-0 overflow-y-auto md:overflow-hidden grid grid-cols-1 md:grid-cols-[268px_1fr] gap-3.5 md:gap-[20px] px-3 sm:px-6 pt-3 md:pt-4 pb-18 md:pb-6">
+      {/* Desktop 2-column body: fluid filter sidebar + scrollable card grid */}
+      <div className="flex-1 min-h-0 overflow-y-auto md:overflow-hidden grid grid-cols-1 md:grid-cols-[clamp(236px,19.5vw,310px)_1fr] gap-3.5 md:gap-[clamp(16px,1.5vw,26px)] px-3 sm:px-5 lg:px-7 pt-3 md:pt-4 pb-18 md:pb-6">
         {/* Desktop Sidebar Filters */}
         <aside className="hidden md:block md:h-full md:overflow-y-auto md:pr-1">
           <div className="bg-white dark:bg-[#1C1A3A] border border-transparent dark:border-[#38336E] rounded-[22px] p-4 mb-3">
