@@ -1,0 +1,78 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #A9B6F6, #7C5CF5 45%, #5B3DF5);
+    color: #14122B;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  html.dark body {
+    background: #121028;
+    color: #F1F0FF;
+  }
+}
+
+.font-mono-tabular {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.sc-backdrop {
+  background: linear-gradient(135deg, #A9B6F6, #7C5CF5 45%, #5B3DF5);
+}
+
+html.dark .sc-backdrop {
+  background: #121028;
+}
+
+.sc-featured-hero {
+  background: linear-gradient(160deg, #7B5CFF, #4A2FE0);
+}
+
+.sc-window-shadow {
+  box-shadow: 0 30px 80px rgba(30, 20, 120, 0.35);
+}
+
+html.dark .sc-window-shadow {
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55);
+}
+
+.sc-cta-shadow {
+  box-shadow: 0 10px 26px rgba(91, 61, 245, 0.4);
+}
+
+.sc-day-tile-shadow {
+  box-shadow: 0 3px 0 #E4E3F0;
+}
+
+html.dark .sc-day-tile-shadow {
+  box-shadow: 0 3px 0 #14122B;
+}
+
+.sc-day-tile-active-shadow {
+  box-shadow: 0 3px 0 #3A22B8;
+}
+
+.sc-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+  align-content: start;
+}
+
+/* Hide scrollbars cleanly for mobile horizontal pill scrollers */
+.sc-no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.sc-no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

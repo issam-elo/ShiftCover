@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>ShiftCover</title><script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script></head>
+<body><x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.bg{font-family:'Plus Jakarta Sans',sans-serif;box-sizing:border-box;padding:48px 56px;background:linear-gradient(135deg,#A9B6F6,#7C5CF5 45%,#5B3DF5);color:#14122B}
+.app{max-width:1168px;margin:0 auto;background:#F0F1F7;border-radius:32px;overflow:hidden;box-shadow:0 30px 80px rgba(30,20,120,.35)}
+.nav{background:#fff;display:flex;align-items:center;gap:14px;padding:14px 24px;flex-wrap:wrap}
+.lo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:20px}
+.mk{width:30px;height:30px;border-radius:10px;background:#5B3DF5}
+.se{flex:1;min-width:180px;max-width:300px;min-height:44px;border-radius:999px;border:0;background:#ECEDF4;padding:0 18px;font:500 14px 'Plus Jakarta Sans',sans-serif;box-sizing:border-box;margin-left:8px}
+.seg{display:flex;background:#ECEDF4;border-radius:999px;padding:4px;margin-left:auto}
+.seg span{flex:1;text-align:center;padding:10px 16px;border-radius:999px;font-size:13px;font-weight:700;color:#4B4A66}
+.seg .on{background:#5B3DF5;color:#fff}
+.lk{font-weight:600;font-size:14px;color:#14122B;text-decoration:none;min-height:44px;display:flex;align-items:center}
+.ib{width:44px;height:44px;border-radius:999px;border:0;background:#ECEDF4;color:#14122B;display:grid;place-items:center}
+.bt{border:0;border-radius:999px;min-height:44px;padding:0 22px;font:700 14px 'Plus Jakarta Sans',sans-serif;background:#5B3DF5;color:#fff}
+.cats{display:flex;gap:10px;padding:16px 24px 0;flex-wrap:wrap}
+.pl{min-height:44px;padding:0 18px;border-radius:999px;border:0;background:#fff;font:600 13px 'Plus Jakarta Sans',sans-serif;color:#14122B}
+.pl.on{background:#5B3DF5;color:#fff}
+.bd{display:grid;grid-template-columns:268px 1fr;gap:20px;padding:16px 24px 28px}
+.pn{background:#fff;border-radius:22px;padding:16px;margin-bottom:12px}
+.ph{display:flex;justify-content:space-between;font-weight:800;font-size:15px;margin-bottom:8px}
+.ph span{font-weight:500;font-size:12px;color:#6B6A85}
+.dg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.dc{min-height:44px;border-radius:14px;border:1px solid #DDDCEA;background:#fff;font:700 13px 'Plus Jakarta Sans',sans-serif;color:#14122B}
+.ck{display:flex;align-items:center;justify-content:space-between;min-height:44px;font-size:14px;font-weight:500}
+.bx{width:22px;height:22px;border-radius:7px;background:#5B3DF5;color:#fff;font:800 13px sans-serif;display:grid;place-items:center}
+.pn .seg{margin:0}
+.ct{grid-column:1/-1;display:flex;justify-content:space-between;font-size:13px;color:#55546F}.ct b{color:#14122B;font-size:15px}
+.gr{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;align-content:start}
+.cd{background:#fff;border-radius:26px;padding:8px;display:flex;flex-direction:column;gap:10px}
+.hp{border-radius:20px;background:#E9EAF3;padding:14px;min-height:150px;box-sizing:border-box;display:flex;flex-direction:column}
+.f .hp{background:linear-gradient(160deg,#7B5CFF,#4A2FE0);color:#fff}
+.r{display:flex;gap:6px;min-height:26px}
+.nw{background:#FFD21F;color:#14122B;font-weight:800;font-size:11px;padding:5px 10px;border-radius:999px}
+.du{margin-left:auto;background:#fff;color:#14122B;font:700 12px 'JetBrains Mono',monospace;padding:5px 10px;border-radius:999px}
+.dy{font-weight:700;font-size:14px;margin-top:auto}
+.tm{font:700 25px 'JetBrains Mono',monospace;letter-spacing:-.02em}
+.zl{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.8;display:flex;gap:8px;align-items:center}
+.pd{background:#FFE08A;color:#5C3B00;border-radius:6px;padding:2px 6px;opacity:1;letter-spacing:0}
+.bm{padding:2px 10px 10px;display:flex;flex-direction:column;gap:10px}
+.tg{display:flex;gap:6px;flex-wrap:wrap}
+.q{background:#14122B;color:#fff;font-weight:700;font-size:12px;padding:6px 11px;border-radius:999px}
+.ag{background:#EFEBFF;color:#4A2FE0;font-weight:700;font-size:12px;padding:6px 11px;border-radius:999px}
+.wo{display:flex;align-items:center;gap:8px;font-size:12.5px;color:#55546F}
+.tl{font:700 11.5px 'JetBrains Mono',monospace;background:#E3E7FF;color:#3730A3;padding:5px 8px;border-radius:8px}
+.wd{margin-left:auto;border:0;background:none;color:#B3261E;font:700 12.5px 'Plus Jakarta Sans',sans-serif;min-height:44px}
+.ac{width:100%;min-height:44px;border-radius:999px;border:1.5px solid #5B3DF5;background:#fff;color:#4A2FE0;font:700 14px 'Plus Jakarta Sans',sans-serif}
+.f .ac{background:#5B3DF5;color:#fff}
+@media(max-width:820px){.bd{grid-template-columns:1fr}.bg{padding:16px}}
+</style>
+</helmet>
+<div class="bg"><div class="app">
+<div class="nav"><div class="lo"><span class="mk"></span>ShiftCover</div><input class="se" aria-label="Search shifts" placeholder="Search name, agent ID or TL ID">
+<div class="seg" role="group" aria-label="Timezone"><span class="on">Morocco</span><span>Canada (ET)</span></div>
+<a class="lk" href="#">TL &amp; Docs</a><button class="ib" aria-label="Switch to dark mode"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg></button><button class="bt">+ Post a cover</button></div>
+<div class="cats"><button class="pl on">All queues</button><button class="pl">Ignite</button><button class="pl">VA</button><button class="pl">Callback</button><button class="pl">Tech Support</button><button class="pl">Credit Ops</button><button class="pl">Customer Support</button></div>
+<div class="bd"><aside>
+<div class="pn"><div class="ph">Day<span>Reset</span></div><div class="dg"><button class="dc">Mon</button><button class="dc">Tue</button><button class="dc">Wed</button><button class="dc">Thu</button><button class="dc">Fri</button><button class="dc">Sat</button></div></div>
+<div class="pn"><div class="ph">Agent type<span>Reset</span></div><div class="ck">Billing<span class="bx">✓</span></div><div class="ck">English only<span class="bx">✓</span></div><div class="ck">French only<span class="bx">✓</span></div></div>
+<div class="pn"><div class="ph">Shift length</div><div class="seg"><span class="on">Any</span><span>≤ 6h</span><span>8h+</span></div></div>
+</aside><main class="gr"><div class="ct"><b>6 open shifts</b><span>Live · times in Morocco time</span></div>
+<article class="cd f"><div class="hp"><div class="r"><span class="nw">NEW</span><span class="du">8h</span></div><div class="dy">Wed 9 Dec</div><div class="tm">15:00–23:00</div><div class="zl">Morocco time</div></div><div class="bm"><div class="tg"><span class="q">Ignite</span><span class="ag">English only</span></div><div class="wo"><span class="tl">TL 7731</span>Samira B. · 40217</div><button class="ac">Accept this shift</button></div></article>
+<article class="cd"><div class="hp"><div class="r"><span class="du">8h</span></div><div class="dy">Thu 10 Dec</div><div class="tm">23:00–07:00</div><div class="zl">Morocco time<span class="pd">ends +1d</span></div></div><div class="bm"><div class="tg"><span class="q">Callback</span><span class="ag">French only</span></div><div class="wo"><span class="tl">TL 5102</span>Youssef K. · 38864<button class="wd">Withdraw</button></div><button class="ac">Accept this shift</button></div></article>
+<article class="cd"><div class="hp"><div class="r"><span class="du">8h</span></div><div class="dy">Fri 11 Dec</div><div class="tm">14:00–22:00</div><div class="zl">Morocco time</div></div><div class="bm"><div class="tg"><span class="q">VA</span><span class="ag">Billing</span></div><div class="wo"><span class="tl">TL 7731</span>Hajar M. · 41090</div><button class="ac">Accept this shift</button></div></article>
+<article class="cd"><div class="hp"><div class="r"><span class="du">6h</span></div><div class="dy">Sat 12 Dec</div><div class="tm">15:00–21:00</div><div class="zl">Morocco time</div></div><div class="bm"><div class="tg"><span class="q">Credit Ops</span><span class="ag">French only</span></div><div class="wo"><span class="tl">TL 2284</span>Imane R. · 40533</div><button class="ac">Accept this shift</button></div></article>
+<article class="cd"><div class="hp"><div class="r"><span class="du">8h</span></div><div class="dy">Mon 15 Dec</div><div class="tm">22:00–06:00</div><div class="zl">Morocco time<span class="pd">ends +1d</span></div></div><div class="bm"><div class="tg"><span class="q">Tech Support</span><span class="ag">English only</span></div><div class="wo"><span class="tl">TL 5102</span>Omar T. · 39712</div><button class="ac">Accept this shift</button></div></article>
+<article class="cd"><div class="hp"><div class="r"><span class="du">6h</span></div><div class="dy">Tue 16 Dec</div><div class="tm">17:00–23:00</div><div class="zl">Morocco time</div></div><div class="bm"><div class="tg"><span class="q">Customer Support</span><span class="ag">Billing</span></div><div class="wo"><span class="tl">TL 6640</span>Salma A. · 41377</div><button class="ac">Accept this shift</button></div></article>
+</main></div></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":960}}'>
+class Component extends DCLogic { renderVals(){ return {}; } }
+</script></body></html>

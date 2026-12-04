@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Accept a cover</title><script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script></head>
+<body><x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.bg{font-family:'Plus Jakarta Sans',sans-serif;box-sizing:border-box;height:960px;padding:48px 56px;background:linear-gradient(135deg,#A9B6F6,#7C5CF5 45%,#5B3DF5);color:#14122B}
+.app{max-width:1168px;height:864px;margin:0 auto;background:#F0F1F7;border-radius:32px;overflow:hidden;box-shadow:0 30px 80px rgba(30,20,120,.35);display:flex;flex-direction:column}
+.nav{background:#fff;display:flex;align-items:center;gap:14px;padding:14px 24px;flex-wrap:wrap}
+.lo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:20px}
+.mk{width:30px;height:30px;border-radius:10px;background:#5B3DF5}
+.lk{font-weight:700;font-size:14px;color:#4A2FE0;text-decoration:none;min-height:44px;display:flex;align-items:center;margin-left:auto}
+.seg{display:flex;background:#ECEDF4;border-radius:999px;padding:4px}
+.seg span{flex:1;text-align:center;padding:10px 16px;border-radius:999px;font-size:13px;font-weight:700;color:#4B4A66}
+.seg .on{background:#5B3DF5;color:#fff}
+.ib{width:44px;height:44px;border-radius:999px;border:0;background:#ECEDF4;color:#14122B;display:grid;place-items:center}
+.hd{padding:20px 24px 14px}.hd h1{margin:0;font-size:28px;letter-spacing:-.02em}.hd p{margin:4px 0 0;color:#55546F;font-size:14px}
+.bd{flex:1;min-height:0;overflow:auto;display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:0 24px 24px}
+.col{display:flex;flex-direction:column;gap:14px}
+.st{background:#fff;border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:14px}
+.sh{display:flex;align-items:center;gap:10px;font-weight:800;font-size:16px}
+.sh span:last-child{margin-left:auto;font-weight:500;font-size:12px;color:#6B6A85}
+.cd{background:#fff;border-radius:26px;padding:8px;display:flex;flex-direction:column;gap:12px}
+.hp{border-radius:20px;background:linear-gradient(160deg,#7B5CFF,#4A2FE0);color:#fff;padding:16px;display:flex;flex-direction:column;gap:6px}
+.r{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600}
+.du{margin-left:auto;background:#fff;color:#14122B;font:700 12px 'JetBrains Mono',monospace;padding:5px 10px;border-radius:999px}
+.dy{font-weight:700;font-size:16px;margin-top:10px}
+.tm{font:700 38px 'JetBrains Mono',monospace;letter-spacing:-.03em}
+.zl{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;display:flex;gap:8px;align-items:center}
+.pd{background:#FFE08A;color:#5C3B00;border-radius:6px;padding:2px 6px;font-size:11px;letter-spacing:0}
+.ex{margin-top:8px;background:rgba(255,255,255,.16);border-radius:14px;padding:10px 14px;display:flex;justify-content:space-between;align-items:center}
+.ex b{font:700 17px 'JetBrains Mono',monospace}
+.bm{padding:0 12px 12px;display:flex;flex-direction:column;gap:12px}
+.tg{display:flex;gap:6px;flex-wrap:wrap}
+.q{background:#14122B;color:#fff;font-weight:700;font-size:12px;padding:6px 11px;border-radius:999px}
+.ag{background:#EFEBFF;color:#4A2FE0;font-weight:700;font-size:12px;padding:6px 11px;border-radius:999px}
+.wo{display:flex;align-items:center;gap:8px;font-size:13px;color:#55546F}
+.tl{font:700 11.5px 'JetBrains Mono',monospace;background:#E3E7FF;color:#3730A3;padding:5px 8px;border-radius:8px}
+.n{margin:0;font-size:14px;line-height:1.5;color:#3B3A55;background:#F7F7FB;border-radius:14px;padding:12px 14px}
+.stp{display:flex;gap:12px;align-items:flex-start;font-size:13.5px;line-height:1.45;color:#3B3A55}
+.no{width:26px;height:26px;border-radius:999px;background:#EFEBFF;color:#4A2FE0;font:800 12px 'Plus Jakarta Sans',sans-serif;display:grid;place-items:center;flex:none}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fl{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:700}
+.in{min-height:48px;border-radius:14px;border:1px solid #DDDCEA;background:#F7F7FB;padding:0 14px;font:500 15px 'Plus Jakarta Sans',sans-serif;box-sizing:border-box;color:#14122B;width:100%}
+.hl{font-size:12px;font-weight:500;color:#6B6A85}
+.ck{display:flex;align-items:center;gap:10px;min-height:44px;font-size:13.5px;font-weight:600}
+.ck input{width:22px;height:22px;accent-color:#5B3DF5;margin:0}
+.go{width:100%;min-height:54px;border-radius:999px;border:0;background:#5B3DF5;color:#fff;font:800 16px 'Plus Jakarta Sans',sans-serif;box-shadow:0 10px 26px rgba(91,61,245,.4)}
+.wp{background:#FFF1F0;border:1px solid #F4C7C3;border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.wp h2{margin:0;font-size:16px;color:#8F1D16}
+.wp p{margin:0;font-size:13px;line-height:1.5;color:#5E2A26}
+.wr{display:flex;gap:10px}
+.wr .in{background:#fff;border-color:#F0B3AD}
+.wb{flex:none;border:0;border-radius:999px;min-height:48px;padding:0 20px;background:#B3261E;color:#fff;font:800 14px 'Plus Jakarta Sans',sans-serif}
+@media(max-width:860px){.bg{height:auto;padding:16px}.app{height:auto}.bd{grid-template-columns:1fr;overflow:visible}}
+</style>
+</helmet>
+<div class="bg"><div class="app">
+<div class="nav"><div class="lo"><span class="mk"></span>ShiftCover</div><a class="lk" href="#">← Back to board</a>
+<div class="seg" role="group" aria-label="Timezone"><span class="on">Morocco</span><span>Canada (ET)</span></div>
+<button class="ib" aria-label="Switch to dark mode"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg></button></div>
+<div class="hd"><h1>Accept this shift cover</h1><p>Check the details, add yours, and it’s yours. The card leaves the board for everyone right away.</p></div>
+<div class="bd">
+<div class="col">
+<article class="cd"><div class="hp"><div class="r">Posted 1 h ago<span class="du">8h</span></div><div class="dy">Thu 10 Dec</div><div class="tm">23:00–07:00</div><div class="zl">Morocco time<span class="pd">ends +1d</span></div>
+<div class="ex"><span class="zl">Canada · ET</span><b>17:00–01:00</b></div></div>
+<div class="bm"><div class="tg"><span class="q">Callback</span><span class="ag">French only</span></div>
+<div class="wo"><span class="tl">TL 5102</span>Posted by Youssef K. · ID 38864</div>
+<p class="n">Late block, happy to swap for a morning later in the week.</p></div></article>
+<section class="st" style="flex:1"><div class="sh"><span>What happens next</span></div>
+<div class="stp"><span class="no">1</span>The card disappears from the board for everyone.</div>
+<div class="stp"><span class="no">2</span>Both team leaders (5102 and yours) are emailed automatically.</div>
+<div class="stp"><span class="no">3</span>The shift is yours. Use your PIN to withdraw if plans change.</div></section>
+</div>
+<div class="col">
+<section class="st"><div class="sh"><span>Your details</span><span>Covering agent</span></div>
+<div class="fg"><label class="fl">Name<input class="in" placeholder="e.g. Hajar M."></label><label class="fl">Agent ID<input class="in" placeholder="e.g. 41090" inputmode="numeric"></label>
+<label class="fl">Your Team Leader ID<input class="in" placeholder="e.g. 7731" inputmode="numeric"></label><label class="fl">PIN (4–6 digits)<input class="in" type="password" placeholder="••••"></label></div>
+<span class="hl">First time with this ID? This creates your PIN.</span>
+<label class="ck"><input type="checkbox" checked="">I’m trained for Callback · French only</label>
+<button class="go">Accept this shift</button></section>
+<section class="wp"><h2>Posted this shift? Withdraw it</h2><p>Enter the PIN you created when you posted. The card is removed from the board and nobody is emailed.</p>
+<div class="wr"><input class="in" type="password" aria-label="Poster PIN" placeholder="Your PIN"><button class="wb">Withdraw</button></div></section>
+</div>
+</div></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":960}}'>
+class Component extends DCLogic { renderVals(){ return {}; } }
+</script></body></html>

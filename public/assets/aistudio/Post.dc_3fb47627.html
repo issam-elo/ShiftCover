@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Post a cover</title><script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script></head>
+<body><x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.bg{font-family:'Plus Jakarta Sans',sans-serif;box-sizing:border-box;height:960px;padding:48px 56px;background:linear-gradient(135deg,#A9B6F6,#7C5CF5 45%,#5B3DF5);color:#14122B}
+.app{max-width:1168px;height:864px;margin:0 auto;background:#F0F1F7;border-radius:32px;overflow:hidden;box-shadow:0 30px 80px rgba(30,20,120,.35);display:flex;flex-direction:column}
+.nav{background:#fff;display:flex;align-items:center;gap:14px;padding:14px 24px;flex-wrap:wrap}
+.lo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:20px}
+.mk{width:30px;height:30px;border-radius:10px;background:#5B3DF5}
+.lk{font-weight:700;font-size:14px;color:#4A2FE0;text-decoration:none;min-height:44px;display:flex;align-items:center;margin-left:auto}
+.seg{display:flex;background:#ECEDF4;border-radius:999px;padding:4px}
+.seg span{flex:1;text-align:center;padding:10px 16px;border-radius:999px;font-size:13px;font-weight:700;color:#4B4A66}
+.seg .on{background:#5B3DF5;color:#fff}
+.ib{width:44px;height:44px;border-radius:999px;border:0;background:#ECEDF4;color:#14122B;display:grid;place-items:center}
+.hd{padding:20px 24px 14px}.hd h1{margin:0;font-size:28px;letter-spacing:-.02em}.hd p{margin:4px 0 0;color:#55546F;font-size:14px}
+.bd{flex:1;min-height:0;overflow:auto;display:grid;grid-template-columns:1fr 300px;gap:14px;padding:0 24px 24px}
+.fm{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr;gap:14px}
+.st{background:#fff;border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:14px}
+.sh{display:flex;align-items:center;gap:10px;font-weight:800;font-size:16px}
+.no{width:28px;height:28px;border-radius:999px;background:#5B3DF5;color:#fff;font:800 13px 'Plus Jakarta Sans',sans-serif;display:grid;place-items:center;flex:none}
+.sh span:last-child{margin-left:auto;font-weight:500;font-size:12px;color:#6B6A85}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fl{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:700}
+.in{min-height:48px;border-radius:14px;border:1px solid #DDDCEA;background:#F7F7FB;padding:0 14px;font:500 15px 'Plus Jakarta Sans',sans-serif;box-sizing:border-box;color:#14122B;width:100%}
+.hl{font-size:12px;font-weight:500;color:#6B6A85}
+.pls{display:flex;gap:8px;flex-wrap:wrap}
+.pl{min-height:44px;padding:0 14px;border-radius:999px;border:0;background:#F0F1F7;font:600 13px 'Plus Jakarta Sans',sans-serif;color:#14122B}
+.pl.on{background:#5B3DF5;color:#fff}
+.st .seg{background:#F0F1F7}
+.dys{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.dt{min-height:64px;border-radius:16px;border:1.5px solid #DDDCEA;background:#fff;font:800 15px 'Plus Jakarta Sans',sans-serif;color:#14122B;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;box-shadow:0 3px 0 #E4E3F0;padding:0}
+.dt small{font:600 12px 'JetBrains Mono',monospace;color:#6B6A85}
+.dt.on{background:#5B3DF5;border-color:#5B3DF5;color:#fff;box-shadow:0 3px 0 #3A22B8}.dt.on small{color:#E0D9FF}
+.pr{font-family:'JetBrains Mono',monospace;font-weight:700;font-size:12px;padding:0 11px}
+.tp{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.tg2{display:flex;align-items:center;gap:5px;font-weight:800;font-size:20px}
+.tg2 label{font:700 12px 'Plus Jakarta Sans',sans-serif;min-width:34px}
+.tb{width:50px;min-height:52px;border-radius:14px;border:1px solid #DDDCEA;background:#F7F7FB;font:700 20px 'JetBrains Mono',monospace;text-align:center;color:#14122B;padding:0}
+.sm{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.du{background:#EFEBFF;color:#4A2FE0;font:700 12px 'JetBrains Mono',monospace;padding:6px 10px;border-radius:999px}
+.pd{background:#FFE08A;color:#5C3B00;border-radius:6px;padding:2px 6px;font-size:11px;letter-spacing:0}
+.sk{display:flex;flex-direction:column;gap:12px}
+.lv{display:flex;align-items:center;gap:8px;font-weight:800;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:#4B4A66}
+.lv i{width:8px;height:8px;border-radius:99px;background:#22C55E}
+.cd{background:#fff;border-radius:26px;padding:8px;display:flex;flex-direction:column;gap:10px}
+.hp{border-radius:20px;background:linear-gradient(160deg,#7B5CFF,#4A2FE0);color:#fff;padding:14px;min-height:140px;box-sizing:border-box;display:flex;flex-direction:column}
+.r{display:flex;gap:6px;min-height:26px}
+.nw{background:#FFD21F;color:#14122B;font-weight:800;font-size:11px;padding:5px 10px;border-radius:999px}
+.r .du{margin-left:auto;background:#fff;color:#14122B}
+.dy{font-weight:700;font-size:14px;margin-top:auto}
+.tm{font:700 25px 'JetBrains Mono',monospace;letter-spacing:-.02em}
+.zl{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;display:flex;gap:8px;align-items:center}
+.bm{padding:2px 10px 10px;display:flex;flex-direction:column;gap:10px}
+.tg{display:flex;gap:6px;flex-wrap:wrap}
+.q{background:#14122B;color:#fff;font-weight:700;font-size:12px;padding:6px 11px;border-radius:999px}
+.ag{background:#EFEBFF;color:#4A2FE0;font-weight:700;font-size:12px;padding:6px 11px;border-radius:999px}
+.wo{display:flex;align-items:center;gap:8px;font-size:12.5px;color:#55546F}
+.tl{font:700 11.5px 'JetBrains Mono',monospace;background:#E3E7FF;color:#3730A3;padding:5px 8px;border-radius:8px}
+.ac{width:100%;min-height:44px;border-radius:999px;border:0;background:#5B3DF5;color:#fff;font:700 14px 'Plus Jakarta Sans',sans-serif;opacity:.55}
+.go{margin-top:auto;width:100%;min-height:54px;border-radius:999px;border:0;background:#5B3DF5;color:#fff;font:800 16px 'Plus Jakarta Sans',sans-serif;box-shadow:0 10px 26px rgba(91,61,245,.4)}
+.nt{font-size:12.5px;line-height:1.5;color:#55546F;text-align:center;margin:0}
+@media(max-width:860px){.bg{height:auto;padding:16px}.app{height:auto}.bd{grid-template-columns:1fr;overflow:visible}.fm{grid-template-columns:1fr;grid-template-rows:none}}
+</style>
+</helmet>
+<div class="bg"><div class="app">
+<div class="nav"><div class="lo"><span class="mk"></span>ShiftCover</div><a class="lk" href="#">← Back to board</a>
+<div class="seg" role="group" aria-label="Timezone"><span class="on">Morocco</span><span>Canada (ET)</span></div>
+<button class="ib" aria-label="Switch to dark mode"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg></button></div>
+<div class="hd"><h1>Post a shift cover</h1><p>No account needed. Takes about a minute.</p></div>
+<div class="bd"><div class="fm">
+<section class="st"><div class="sh"><span class="no">1</span><span>About you</span></div>
+<div class="fg"><label class="fl">Name<input class="in" value="Samira B."></label><label class="fl">Agent ID<input class="in" value="40217" inputmode="numeric"></label>
+<label class="fl">Team Leader ID<input class="in" value="5102" inputmode="numeric"></label><label class="fl">PIN (4–6 digits)<input class="in" type="password" value="1234"></label></div>
+<span class="hl">First time with this ID? This creates your PIN. You need it to withdraw.</span></section>
+<section class="st"><div class="sh"><span class="no">2</span><span>Queue and agent type</span></div>
+<div class="pls"><button class="pl">Ignite</button><button class="pl">VA</button><button class="pl on">Callback</button><button class="pl">Tech Support</button><button class="pl">Credit Ops</button><button class="pl">Customer Support</button></div>
+<div class="seg" role="group" aria-label="Agent type"><span>Billing</span><span>English only</span><span class="on">French only</span></div></section>
+<section class="st"><div class="sh"><span class="no">3</span><span>Which day?</span><span>Sunday is always off</span></div>
+<div class="dys"><button class="dt">Mon<small>7</small></button><button class="dt">Tue<small>8</small></button><button class="dt">Wed<small>9</small></button><button class="dt on">Thu<small>10</small></button><button class="dt">Fri<small>11</small></button><button class="dt">Sat<small>12</small></button></div>
+<label class="fl">Note (optional)<input class="in" placeholder="Anything the covering agent should know"></label></section>
+<section class="st"><div class="sh"><span class="no">4</span><span>What time?</span><span>Entered in Morocco time</span></div>
+<div class="pls"><button class="pl pr">08:00–16:00</button><button class="pl pr">14:00–22:00</button><button class="pl pr on">23:00–07:00</button></div>
+<div class="tp"><div class="tg2"><label for="s1">Start</label><input class="tb" id="s1" value="23"> : <input class="tb" aria-label="Start minute" value="00"></div><div class="tg2"><label for="e1">End</label><input class="tb" id="e1" value="07"> : <input class="tb" aria-label="End minute" value="00"></div></div>
+<div class="sm"><span class="du">8h</span><span class="pd">ends +1d</span><span class="hl">Everyone sees it in their own timezone.</span></div></section>
+</div>
+<aside class="sk"><div class="lv"><i></i>Live preview</div>
+<article class="cd"><div class="hp"><div class="r"><span class="nw">NEW</span><span class="du">8h</span></div><div class="dy">Thu 10 Dec</div><div class="tm">23:00–07:00</div><div class="zl">Morocco time<span class="pd">ends +1d</span></div></div><div class="bm"><div class="tg"><span class="q">Callback</span><span class="ag">French only</span></div><div class="wo"><span class="tl">TL 5102</span>Samira B. · 40217</div><button class="ac" tabindex="-1">Accept this shift</button></div></article>
+<p class="nt">It appears on the board instantly. Your team leader is emailed when someone accepts it. Withdraw any time with your PIN.</p>
+<button class="go">Post shift cover</button></aside>
+</div></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":960}}'>
+class Component extends DCLogic { renderVals(){ return {}; } }
+</script></body></html>
